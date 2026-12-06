@@ -20,7 +20,6 @@ You may come back later, as you wish if this readme.md is updated.   -->
 ## 👾 Latest Twitch Stream Archives
 <!-- TWITCH:START -->
 - [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 最後一次的…… 積分賽](https://www.twitch.tv/videos/2940303661)
-- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ Demo 特工上綫中 ft. @mingixu_yuki](https://www.twitch.tv/videos/2934877112)
 <!-- TWITCH:END -->
 
 
