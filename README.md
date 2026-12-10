@@ -29,6 +29,12 @@ You may come back later, as you wish if this readme.md is updated.   -->
 <!-- YOUTUBE:END -->
 
 <!-- BEGIN YOUTUBE-CARDS -->
+<a href="https://www.youtube.com/watch?v=oAoLogMSlmY">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oAoLogMSlmY&title=%E9%80%99%E9%9A%BB%E8%80%81%E9%B7%B9%E9%81%AD%E9%81%87%E4%B8%8A%E7%99%BE%E6%AC%A1%E6%85%98%E7%83%88%E9%99%A3%E4%BA%A1%EF%BC%81%E7%AB%9F%E5%8F%AA%E7%82%BA%E4%BA%86%E8%A7%A3%E9%8E%96%E6%9C%80%E7%B5%82%E9%9A%B1%E8%97%8F%E7%A5%9E%E9%B3%A5+%7C+%E3%80%90%E9%A3%9B%E5%A4%A9%E8%B2%93%E5%92%AA%E3%80%91&lang=zh&timestamp=1796836408&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5899">
+    <img src="https://ytcards.demolab.com/?id=oAoLogMSlmY&title=%E9%80%99%E9%9A%BB%E8%80%81%E9%B7%B9%E9%81%AD%E9%81%87%E4%B8%8A%E7%99%BE%E6%AC%A1%E6%85%98%E7%83%88%E9%99%A3%E4%BA%A1%EF%BC%81%E7%AB%9F%E5%8F%AA%E7%82%BA%E4%BA%86%E8%A7%A3%E9%8E%96%E6%9C%80%E7%B5%82%E9%9A%B1%E8%97%8F%E7%A5%9E%E9%B3%A5+%7C+%E3%80%90%E9%A3%9B%E5%A4%A9%E8%B2%93%E5%92%AA%E3%80%91&lang=zh&timestamp=1796836408&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5899" alt="這隻老鷹遭遇上百次慘烈陣亡！竟只為了解鎖最終隱藏神鳥 | 【飛天貓咪】" title="這隻老鷹遭遇上百次慘烈陣亡！竟只為了解鎖最終隱藏神鳥 | 【飛天貓咪】">
+  </picture>
+</a>
 <a href="https://www.youtube.com/shorts/u5lMc2n462g">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=u5lMc2n462g&title=%E2%80%9D%E9%9D%A0%EF%BC%8C%E6%88%91%E8%AF%B4%E7%9A%84%E6%98%AF%E7%8E%B0%E5%AE%9E%E9%87%8C%E7%9A%84%E9%97%A8%EF%BC%81%E2%80%9C&lang=zh&timestamp=1795357107&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=62">
@@ -57,12 +63,6 @@ You may come back later, as you wish if this readme.md is updated.   -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AyS_X6axIrE&title=%E3%80%90%E6%BB%B4%E7%AD%94%EF%BC%9A%E5%8F%8C%E4%BA%BA%E5%86%92%E9%99%A9%E3%80%91%EF%BC%88%23000%EF%BC%89%E6%99%82%E9%96%93%E5%B7%AE%E4%B8%8D%E5%A4%9A%E5%92%AF+%EF%BC%88%E7%87%A6%E7%AC%91&lang=zh&timestamp=1792949435&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4346">
     <img src="https://ytcards.demolab.com/?id=AyS_X6axIrE&title=%E3%80%90%E6%BB%B4%E7%AD%94%EF%BC%9A%E5%8F%8C%E4%BA%BA%E5%86%92%E9%99%A9%E3%80%91%EF%BC%88%23000%EF%BC%89%E6%99%82%E9%96%93%E5%B7%AE%E4%B8%8D%E5%A4%9A%E5%92%AF+%EF%BC%88%E7%87%A6%E7%AC%91&lang=zh&timestamp=1792949435&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4346" alt="【滴答：双人冒险】（#000）時間差不多咯 （燦笑" title="【滴答：双人冒险】（#000）時間差不多咯 （燦笑">
-  </picture>
-</a>
-<a href="https://www.youtube.com/watch?v=z6Nos-__qkw">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=z6Nos-__qkw&title=%E7%AC%AC%E4%B8%80%E5%B1%86%E6%AD%90%E6%B4%B2%E6%9D%AF%E7%AB%B6%E8%B3%BD%EF%BC%8C%E9%96%8B%E8%B7%91%EF%BC%81+%7C+%E3%80%90Gamble+with+your+friends%E3%80%91&lang=zh&timestamp=1792867427&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=14705">
-    <img src="https://ytcards.demolab.com/?id=z6Nos-__qkw&title=%E7%AC%AC%E4%B8%80%E5%B1%86%E6%AD%90%E6%B4%B2%E6%9D%AF%E7%AB%B6%E8%B3%BD%EF%BC%8C%E9%96%8B%E8%B7%91%EF%BC%81+%7C+%E3%80%90Gamble+with+your+friends%E3%80%91&lang=zh&timestamp=1792867427&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=14705" alt="第一屆歐洲杯競賽，開跑！ | 【Gamble with your friends】" title="第一屆歐洲杯競賽，開跑！ | 【Gamble with your friends】">
   </picture>
 </a>
 <!-- END YOUTUBE-CARDS -->
