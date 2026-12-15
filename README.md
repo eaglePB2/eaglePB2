@@ -19,7 +19,7 @@ You may come back later, as you wish if this readme.md is updated.   -->
 
 ## 👾 Latest Twitch Stream Archives
 <!-- TWITCH:START -->
-- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 最後一次的…… 積分賽](https://www.twitch.tv/videos/2940303661)
+- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 可能每個星期二都可以開臺……？](https://www.twitch.tv/videos/2959367792)
 <!-- TWITCH:END -->
 
 
