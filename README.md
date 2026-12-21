@@ -19,6 +19,8 @@ You may come back later, as you wish if this readme.md is updated.   -->
 
 ## 👾 Latest Twitch Stream Archives
 <!-- TWITCH:START -->
+- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 這將會是……最後的雀魂日麻了……](https://www.twitch.tv/videos/2963934704)
+- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 這次 總算是最長的了吧……？](https://www.twitch.tv/videos/2963746586)
 - [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 12月個人邀請賽 第一階段](https://www.twitch.tv/videos/2962979240)
 - [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 逆轉！逆轉7都出了才打算要把逆轉3打完嗎？](https://www.twitch.tv/videos/2962790965)
 - [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 可能每個星期二都可以開臺……？](https://www.twitch.tv/videos/2959367792)
