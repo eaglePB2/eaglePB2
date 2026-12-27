@@ -33,6 +33,12 @@ You may come back later, as you wish if this readme.md is updated.   -->
 <!-- YOUTUBE:END -->
 
 <!-- BEGIN YOUTUBE-CARDS -->
+<a href="https://www.youtube.com/watch?v=GaFASNdT_r4">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GaFASNdT_r4&title=%E3%80%90We+were+here+forever%E3%80%91%EF%BC%88%23000%EF%BC%89We+were+here+%E7%B3%BB%E5%88%97%E7%AC%AC%E5%9B%9B%E4%BD%9C%EF%BC%8C%E9%80%99%E6%B8%B8%E6%88%B2%E7%9C%9F%E7%9A%84%E8%AA%8D%E7%9C%9F%E4%BA%86%EF%BC%8C%E5%85%A8%E9%83%A8%E5%8A%A0%E8%B5%B7%E4%BE%86%E9%83%BD%E6%B2%92%E6%9C%89%E6%AF%94%E9%80%99%E5%80%8B%E9%95%B7%E2%80%A6%E2%80%A6+%E8%8A%A5%E6%9C%AB%E7%9A%84%E8%BE%9B%E8%BE%A3%E6%84%9F%E8%AA%B0%E6%87%82QAQ&lang=zh&timestamp=1798366471&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=0">
+    <img src="https://ytcards.demolab.com/?id=GaFASNdT_r4&title=%E3%80%90We+were+here+forever%E3%80%91%EF%BC%88%23000%EF%BC%89We+were+here+%E7%B3%BB%E5%88%97%E7%AC%AC%E5%9B%9B%E4%BD%9C%EF%BC%8C%E9%80%99%E6%B8%B8%E6%88%B2%E7%9C%9F%E7%9A%84%E8%AA%8D%E7%9C%9F%E4%BA%86%EF%BC%8C%E5%85%A8%E9%83%A8%E5%8A%A0%E8%B5%B7%E4%BE%86%E9%83%BD%E6%B2%92%E6%9C%89%E6%AF%94%E9%80%99%E5%80%8B%E9%95%B7%E2%80%A6%E2%80%A6+%E8%8A%A5%E6%9C%AB%E7%9A%84%E8%BE%9B%E8%BE%A3%E6%84%9F%E8%AA%B0%E6%87%82QAQ&lang=zh&timestamp=1798366471&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=0" alt="【We were here forever】（#000）We were here 系列第四作，這游戲真的認真了，全部加起來都沒有比這個長…… 芥末的辛辣感誰懂QAQ" title="【We were here forever】（#000）We were here 系列第四作，這游戲真的認真了，全部加起來都沒有比這個長…… 芥末的辛辣感誰懂QAQ">
+  </picture>
+</a>
 <a href="https://www.youtube.com/watch?v=hi9ov5spj00">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=hi9ov5spj00&title=%E3%80%90What+Remains+of+Edith+Finch%E3%80%91%EF%BC%88%23000%EF%BC%89%E8%A9%9B%E5%92%92%E5%9C%8D%E7%B9%9E%E5%9C%A8%E8%8A%AC%E5%A5%87%E7%9A%84%E5%AE%B6%E6%97%8F%E4%B9%8B%E4%B8%AD%EF%BC%8C%E4%BD%86%E9%80%99%E7%9C%9F%E7%9A%84%E5%8F%AA%E6%98%AF%E8%A9%9B%E5%92%92%E9%80%99%E9%BA%BD%E7%B0%A1%E5%96%AE%E5%97%8E%EF%BC%9F&lang=zh&timestamp=1797406043&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=9521">
@@ -61,12 +67,6 @@ You may come back later, as you wish if this readme.md is updated.   -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=rBH4r7FImmI&title=%E3%80%90We+were+here+too%E3%80%91%EF%BC%88%23000%EF%BC%89We+were+here+%E7%B3%BB%E5%88%97%E7%AC%AC%E4%BA%8C%E4%BD%9C%EF%BC%8C%E8%80%81%E9%B7%B9%E8%88%87%E5%B8%83%E4%B8%81%E8%83%BD%E5%90%A6%E6%8A%97%E4%BD%8F%E6%99%82%E9%96%93%E5%A3%93%E5%8A%9B%E5%90%83%E6%BB%BF%E7%9A%84%E9%97%9C%E5%8D%A1%EF%BC%9F&lang=zh&timestamp=1794240622&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=8017">
     <img src="https://ytcards.demolab.com/?id=rBH4r7FImmI&title=%E3%80%90We+were+here+too%E3%80%91%EF%BC%88%23000%EF%BC%89We+were+here+%E7%B3%BB%E5%88%97%E7%AC%AC%E4%BA%8C%E4%BD%9C%EF%BC%8C%E8%80%81%E9%B7%B9%E8%88%87%E5%B8%83%E4%B8%81%E8%83%BD%E5%90%A6%E6%8A%97%E4%BD%8F%E6%99%82%E9%96%93%E5%A3%93%E5%8A%9B%E5%90%83%E6%BB%BF%E7%9A%84%E9%97%9C%E5%8D%A1%EF%BC%9F&lang=zh&timestamp=1794240622&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=8017" alt="【We were here too】（#000）We were here 系列第二作，老鷹與布丁能否抗住時間壓力吃滿的關卡？" title="【We were here too】（#000）We were here 系列第二作，老鷹與布丁能否抗住時間壓力吃滿的關卡？">
-  </picture>
-</a>
-<a href="https://www.youtube.com/watch?v=v_XPH1fHQCg">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=v_XPH1fHQCg&title=%E3%80%90%E9%80%86%E8%BD%89%E8%A3%81%E5%88%A43%E3%80%91%EF%BC%88%23009%EF%BC%89%E8%A9%B1%E8%AA%AC%E6%88%90%E6%AD%A5%E5%A0%82%E6%80%8E%E9%BA%BD%E6%9C%89%E5%86%92%E7%89%8C%E8%B2%A8%E4%BE%86%E8%91%97%EF%BC%9F%E9%80%99%E7%AB%A0%E4%BC%BC%E4%B9%8E%E5%A5%BD%E5%83%8F%E5%BE%88%E7%B0%A1%E5%96%AE%E4%BE%86%E8%91%97%EF%BC%9F&lang=zh&timestamp=1793949204&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=17298">
-    <img src="https://ytcards.demolab.com/?id=v_XPH1fHQCg&title=%E3%80%90%E9%80%86%E8%BD%89%E8%A3%81%E5%88%A43%E3%80%91%EF%BC%88%23009%EF%BC%89%E8%A9%B1%E8%AA%AC%E6%88%90%E6%AD%A5%E5%A0%82%E6%80%8E%E9%BA%BD%E6%9C%89%E5%86%92%E7%89%8C%E8%B2%A8%E4%BE%86%E8%91%97%EF%BC%9F%E9%80%99%E7%AB%A0%E4%BC%BC%E4%B9%8E%E5%A5%BD%E5%83%8F%E5%BE%88%E7%B0%A1%E5%96%AE%E4%BE%86%E8%91%97%EF%BC%9F&lang=zh&timestamp=1793949204&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=17298" alt="【逆轉裁判3】（#009）話説成步堂怎麽有冒牌貨來著？這章似乎好像很簡單來著？" title="【逆轉裁判3】（#009）話説成步堂怎麽有冒牌貨來著？這章似乎好像很簡單來著？">
   </picture>
 </a>
 <!-- END YOUTUBE-CARDS -->
