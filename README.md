@@ -19,11 +19,11 @@ You may come back later, as you wish if this readme.md is updated.   -->
 
 ## 👾 Latest Twitch Stream Archives
 <!-- TWITCH:START -->
+- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 麥塊基岩版又給我個什麽活來這？](https://www.twitch.tv/videos/2974760780)
+- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 纪念碑谷3，我最后一颗宝石…… 拼上去了……](https://www.twitch.tv/videos/2974624883)
 - [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ We were here 永遠版 他真的要把我們永遠困在這裏了](https://www.twitch.tv/videos/2969984939)
 - [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ We were here 永遠版 他真的要把我們永遠困在這裏了](https://www.twitch.tv/videos/2968227354)
 - [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 這將會是……最後的雀魂日麻了……](https://www.twitch.tv/videos/2963934704)
-- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 這次 總算是最長的了吧……？](https://www.twitch.tv/videos/2963746586)
-- [☾ 早班晚播 ⋆ @eaglepb2 ⋆☽ 12月個人邀請賽 第一階段](https://www.twitch.tv/videos/2962979240)
 <!-- TWITCH:END -->
 
 
